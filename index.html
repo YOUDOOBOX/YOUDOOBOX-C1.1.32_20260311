@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>系统更新 - Youdoo Box</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+            background-color: #f5f7fa;
+            color: #333;
+            line-height: 1.6;
+        }
+        .container {
+            max-width: 600px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+        .header {
+            text-align: center;
+            padding: 30px 0;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            border-radius: 12px;
+            margin-bottom: 20px;
+            box-shadow: 0 4px 15px rgba(102, 126, 234, 0.3);
+        }
+        .header h1 {
+            font-size: 24px;
+            margin-bottom: 10px;
+            font-weight: 600;
+        }
+        .header p {
+            font-size: 14px;
+            opacity: 0.9;
+        }
+        .info-card {
+            background: white;
+            border-radius: 12px;
+            padding: 20px;
+            margin-bottom: 20px;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+        }
+        .info-item {
+            display: flex;
+            justify-content: space-between;
+            padding: 10px 0;
+            border-bottom: 1px solid #eee;
+        }
+        .info-item:last-child {
+            border-bottom: none;
+        }
+        .info-label {
+            color: #666;
+            font-size: 14px;
+        }
+        .info-value {
+            font-weight: 500;
+            font-size: 14px;
+            text-align: right;
+        }
+        .section-title {
+            font-size: 18px;
+            font-weight: 600;
+            margin-bottom: 15px;
+            color: #333;
+            display: flex;
+            align-items: center;
+        }
+        .section-title::before {
+            content: '';
+            display: inline-block;
+            width: 4px;
+            height: 18px;
+            background: #667eea;
+            margin-right: 10px;
+            border-radius: 2px;
+        }
+        .update-list {
+            list-style: none;
+        }
+        .update-list li {
+            position: relative;
+            padding-left: 20px;
+            margin-bottom: 12px;
+            font-size: 15px;
+            color: #444;
+        }
+        .update-list li::before {
+            content: '•';
+            position: absolute;
+            left: 0;
+            color: #667eea;
+            font-weight: bold;
+        }
+        .tips-box {
+            background: #fff7e6;
+            border-left: 4px solid #faad14;
+            padding: 15px;
+            border-radius: 0 8px 8px 0;
+            margin-bottom: 15px;
+        }
+        .tips-title {
+            font-weight: 600;
+            color: #ad6800;
+            margin-bottom: 8px;
+            font-size: 15px;
+        }
+        .tips-text {
+            font-size: 14px;
+            color: #666;
+            margin-bottom: 8px;
+        }
+        .tips-text:last-child {
+            margin-bottom: 0;
+        }
+        .contact-box {
+            text-align: center;
+            padding: 20px;
+            background: white;
+            border-radius: 12px;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+        }
+        .hotline {
+            font-size: 24px;
+            font-weight: bold;
+            color: #667eea;
+            margin-top: 10px;
+        }
+        .footer {
+            text-align: center;
+            padding: 20px;
+            color: #999;
+            font-size: 12px;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>系统更新</h1>
+            <p>全新版本，为您带来更好体验</p>
+        </div>
+
+        <div class="info-card">
+            <div class="info-item">
+                <span class="info-label">系统版本</span>
+                <span class="info-value">C1.1.32_20260311</span>
+            </div>
+            <div class="info-item">
+                <span class="info-label">更新时间</span>
+                <span class="info-value">2026年03月11日</span>
+            </div>
+            <div class="info-item">
+                <span class="info-label">使用设备</span>
+                <span class="info-value">Youdoo Box</span>
+            </div>
+            <div class="info-item">
+                <span class="info-label">更新包大小</span>
+                <span class="info-value">2.1 G</span>
+            </div>
+        </div>
+
+        <div class="info-card">
+            <div class="section-title">核心更新内容</div>
+            <ul class="update-list">
+                <li>优化系统内核调度逻辑，大幅降低设备高负载场景下的卡顿、掉帧问题，提升运行流畅度</li>
+                <li>优化系统电源管理策略，改善设备待机功耗，提升续航 / 供电稳定性</li>
+                <li>修复部分场景下，设备因电源电压波动导致的闪退、卡顿、意外重启问题</li>
+            </ul>
+        </div>
+
+        <div class="info-card">
+            <div class="section-title">更新注意事项</div>
+            
+            <div class="tips-box">
+                <div class="tips-title">温馨提示</div>
+                <div class="tips-text">升级过程中，请保持设备正常供电（主机设备请使用官方标配电源线），请勿断电、重启设备或拔插存储设备，避免设备出现故障。</div>
+            </div>
+
+            <div class="tips-box">
+                <div class="tips-text">升级完成后，设备可能会出现短暂的发热、卡顿、后台应用适配加载，属于正常现象，重启设备后即可恢复正常。</div>
+            </div>
+
+            <div class="tips-box">
+                <div class="tips-text">本次更新为全量推送，若暂未收到更新推送，请耐心等待，可前往「设置 - 系统 - 系统版本」手动检测升级。</div>
+            </div>
+        </div>
+
+        <div class="contact-box">
+            <div class="section-title" style="justify-content: center;">遇到问题？</div>
+            <p style="color: #666; font-size: 14px;">若升级后遇到功能异常、使用问题，请联系我们客服处理</p>
+            <div class="hotline">400-661-8877</div>
+        </div>
+
+        <div class="footer">
+        </div>
+    </div>
+</body>
+</html>
